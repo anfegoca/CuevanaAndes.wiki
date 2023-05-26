@@ -1,6 +1,6 @@
 # Diagrama de clases
 
-![Diagrama del proyecto](https://github.com/anfegoca/CuevanaAndes/blob/main/resources/classDiagram.png)
+![Diagrama del proyecto](https://github.com/anfegoca/CuevanaAndes/blob/main/resources/classDiagram.jfif)
 
 # Glosario de Términos
 
