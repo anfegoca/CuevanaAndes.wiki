@@ -1,6 +1,6 @@
 # Diagrama de clases
 
-![Diagrama del proyecto](https://app.genmymodel.com/api/projects/_wdML0PpoEe2JlLbgf0QSMg/diagrams/_wdML0_poEe2JlLbgf0QSMg/jpeg)
+![Diagrama del proyecto](https://github.com/anfegoca/CuevanaAndes/blob/main/resources/classDiagram.png)
 
 # Glosario de Términos
 
