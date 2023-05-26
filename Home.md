@@ -1,6 +1,6 @@
 # Diagrama de clases
 
-![Diagrama del proyecto](https://app.genmymodel.com/api/projects/_wdML0PpoEe2JlLbgf0QSMg/diagrams/_wdML0_poEe2JlLbgf0QSMg/svg)
+![Diagrama del proyecto](https://app.genmymodel.com/api/projects/_wdML0PpoEe2JlLbgf0QSMg/diagrams/_wdML0_poEe2JlLbgf0QSMg/png)
 
 # Glosario de Términos
 
