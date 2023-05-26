@@ -15,10 +15,12 @@
 
 1. Una **Platform** puede tener varios **Plan** de suscripción disponibles para los usuarios.
 
-2. Cada **Serie** pertenece a una **Category** específica.
+2. Una **Platform** tiene varias **Category** asociadas.
 
-3. Una **Serie** puede tener múltiples **Episode**.
+3. Cada **Serie** pertenece a una **Category** específica.
 
-4. Un **Collaborator** puede participar en la creación de varias **Serie**. Un **Collaborator** puede ser un **Actor** o un **Director**.
+4. Una **Serie** puede tener múltiples **Episode**.
 
-5. Un **Episodio** puede tener múltiples **Collaborator**, como **Actor** y **Director**.
+5. Un **Collaborator** puede participar en la creación de varias **Serie**. Un **Collaborator** puede ser un **Actor** o un **Director**.
+
+6. Un **Episodio** puede tener múltiples **Collaborator**, como **Actor** y **Director**.
